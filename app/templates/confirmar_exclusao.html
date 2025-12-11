@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Excluir Funcionário</title>
+</head>
+<body>
+
+    <h2>Tem certeza que deseja excluir o funcionário abaixo?</h2>
+
+    <p><strong>Nome:</strong> {{ object.nome }}</p>
+    <p><strong>CPF:</strong> {{ object.cpf }}</p>
+
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-danger">Excluir</button>
+        <button type="button" class="btn btn-success" onClick="history.go(-1)">Cancelar</button>
+    </form>
+
+</body>
+</html>
